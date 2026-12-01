@@ -18,12 +18,3 @@ Many rely on BBC digital products purely out of habit:
 - **Education:** Independent, syllabus-aligned learning hubs (Oak National Academy, Khan Academy) offer structured resources outside Bitesize.
 
 ---
-
-## Deployment
-
-Hosted on Vercel at [bbcalternatives.vercel.app](https://bbcalternatives.vercel.app/). 
-
-Because the project contains no build step or node bundling, updates deploy instantly upon pushing to the connected repository or via the Vercel CLI:
-
-```sh
-npx vercel --prod
