@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Independent Alternatives to BBC Services — Open Web Directory</title>
+  <meta name="description" content="A curated, static directory of free, independent, public-service, and open-access alternatives to BBC digital products.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Independent Alternatives to BBC Digital Services">
+  <meta property="og:description" content="A curated, static directory of free, independent, public-service, and open-access alternatives to BBC websites, live streams, and archives.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Crect x='6' y='7' width='20' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='14' width='14' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='21' width='20' height='3' fill='%23faf9f6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Skip to directory</a>
+
+  <div class="page-wrap" id="top">
+    <header class="masthead">
+      <p class="eyebrow">DIRECTORY // STATIC EDITION // NO TRACKERS</p>
+      <h1>Independent Alternatives to BBC Digital Services</h1>
+      <p class="subtitle">
+        A plain, fast, local-first index of public-service, independent, and open-access replacements for standard BBC websites, streams, and archives.
+      </p>
+    </header>
+
+    <main id="directory" tabindex="-1">
+      <section class="controls" aria-label="Search and filter directory">
+        <div class="control-row">
+          <div class="search-field">
+            <label for="search-input">Search directory <span class="key-hint">(press <kbd>/</kbd>)</span></label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="e.g. weather, Sky News, YouTube, Wales, Scotland, RSS..."
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </div>
+
+          <div class="select-group">
+            <div class="select-field">
+              <label for="tag-select">License / Status</label>
+              <select id="tag-select">
+                <option value="all">All tags</option>
+              </select>
+            </div>
+
+            <div class="select-field">
+              <label for="sort-select">Sort</label>
+              <select id="sort-select">
+                <option value="default">Curated order</option>
+                <option value="az">BBC service (A–Z)</option>
+                <option value="category">Category (A–Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <nav class="category-nav" aria-label="Filter by category">
+          <span class="filter-label" id="category-group-label">Category:</span>
+          <div id="category-buttons" class="category-buttons" role="group" aria-labelledby="category-group-label"></div>
+        </nav>
+
+        <noscript>
+          <p class="noscript-note">
+            JavaScript is disabled. Enable JavaScript to search and filter entries interactively.
+          </p>
+        </noscript>
+      </section>
+
+      <div class="status-bar">
+        <p id="result-status" aria-live="polite">Loading directory…</p>
+        <div class="status-actions">
+          <button id="reset-btn" class="text-btn" type="button" hidden>Reset filters</button>
+          <button id="export-opml-btn" class="text-btn" type="button" hidden>Export RSS (.opml)</button>
+        </div>
+      </div>
+
+      <section id="directory-list" class="directory-list" aria-label="BBC service alternatives"></section>
+
+      <section id="empty-state" class="empty-state" hidden aria-label="No results">
+        <h2>No matching services found</h2>
+        <p>No BBC services or alternatives matched your current search query or filter selection.</p>
+        <button id="empty-reset-btn" class="action-btn" type="button">Reset filters</button>
+      </section>
+
+      <section id="data-error-state" class="empty-state" hidden role="alert">
+        <h2>Directory data failed to load</h2>
+        <p><code>data.js</code> could not be loaded or contains no entries. Check that all files are present in the same directory and reload.</p>
+        <button id="reload-btn" class="action-btn" type="button">Reload page</button>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <h2>Colophon</h2>
+      <p>
+        This directory exists to document practical, free, independent, and public-interest web resources that work without mandatory paywalls, app lock-in, or algorithmic feeds. Listings prioritize primary sources, open standards (such as direct RSS feeds), and transparent funding models. Note for UK visitors: all listed services are subscription-free, though UK law still requires a TV licence to watch live broadcast television as it airs (unlike non-BBC on-demand catch-up or video clips). See <code>README.md</code> to add listings or verify outbound links with <code>check-links.js</code>.
+      </p>
+      <p class="colophon-meta">
+        <span>Built with plain HTML, CSS, and vanilla JS.</span>
+        <span>Zero cookies, zero analytics, zero external requests; works offline via <code>file://</code>.</span>
+        <span>Last updated: <time datetime="2026-12-01">2026-12-01</time>.</span>
+        <span class="key-hint">Shortcuts: <kbd>/</kbd> to search, <kbd>Esc</kbd> to clear.</span>
+        <span><a href="#top">Back to top</a></span>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

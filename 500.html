@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <title>500 Server Error — Independent Alternatives to BBC Services</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Crect x='6' y='7' width='20' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='14' width='14' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='21' width='20' height='3' fill='%23faf9f6'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #111111;
+      --ink-muted: #4a4a4a;
+      --border: #c8c5bc;
+      --border-strong: #111111;
+      --focus: #ffdd00;
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: ui-monospace, "Cascading Mono", Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #181817;
+        --ink: #eae8e1;
+        --ink-muted: #b5b2a8;
+        --border: #3d3d37;
+        --border-strong: #eae8e1;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+    }
+    .page-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem max(1.25rem, env(safe-area-inset-right)) 3rem max(1.25rem, env(safe-area-inset-left));
+    }
+    .masthead {
+      padding-bottom: 1rem;
+      border-bottom: 3px solid var(--border-strong);
+      margin-bottom: 1.5rem;
+    }
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.1rem);
+      line-height: 1.2;
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--border-strong);
+      padding: 1.25rem;
+    }
+    .card p { margin: 0 0 1rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      min-height: 44px;
+      padding: 0.6rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      background-color: var(--ink);
+      color: var(--bg);
+      border: 2px solid var(--ink);
+      cursor: pointer;
+    }
+    .btn-secondary {
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      background-color: var(--focus);
+      color: #111111;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="masthead">
+      <p class="eyebrow">HTTP 500 // SERVER ERROR</p>
+      <h1>Something went wrong on the server</h1>
+    </header>
+
+    <main>
+      <section class="card">
+        <p>
+          The static host encountered an unexpected error while serving this request. Try reloading in a moment or returning to the main directory index.
+        </p>
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.location.reload()">Try again</button>
+          <a class="btn btn-secondary" href="./">Return to directory</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

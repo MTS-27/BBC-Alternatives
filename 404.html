@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <title>404 Page Not Found — Independent Alternatives to BBC Services</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Crect x='6' y='7' width='20' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='14' width='14' height='3' fill='%23faf9f6'/%3E%3Crect x='6' y='21' width='20' height='3' fill='%23faf9f6'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #111111;
+      --ink-muted: #4a4a4a;
+      --border: #c8c5bc;
+      --border-strong: #111111;
+      --link: #003399;
+      --focus: #ffdd00;
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: ui-monospace, "Cascading Mono", Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --surface: #181817;
+        --ink: #eae8e1;
+        --ink-muted: #b5b2a8;
+        --border: #3d3d37;
+        --border-strong: #eae8e1;
+        --link: #7db3ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+    }
+    .page-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem max(1.25rem, env(safe-area-inset-right)) 3rem max(1.25rem, env(safe-area-inset-left));
+    }
+    .masthead {
+      padding-bottom: 1rem;
+      border-bottom: 3px solid var(--border-strong);
+      margin-bottom: 1.5rem;
+    }
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.1rem);
+      line-height: 1.2;
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--border-strong);
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .card p { margin: 0 0 0.9rem; }
+    .card p:last-child { margin-bottom: 0; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      min-height: 44px;
+      padding: 0.6rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      background-color: var(--ink);
+      color: var(--bg);
+      border: 2px solid var(--ink);
+      cursor: pointer;
+    }
+    .btn-secondary {
+      background-color: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+    a { color: var(--link); }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      background-color: var(--focus);
+      color: #111111;
+    }
+    .quick-links {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    .quick-links ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1rem;
+      list-style: none;
+      margin: 0.5rem 0 0;
+      padding: 0;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="masthead">
+      <p class="eyebrow">HTTP 404 // PAGE NOT FOUND</p>
+      <h1>That page does not exist in this directory</h1>
+    </header>
+
+    <main>
+      <section class="card">
+        <p>
+          The URL you requested could not be found. This site is a single-page static directory—all BBC service alternatives live on the main index page.
+        </p>
+        <div class="actions">
+          <a class="btn" href="./">Return to directory</a>
+          <button class="btn btn-secondary" type="button" onclick="history.back()">Go back</button>
+        </div>
+
+        <div class="quick-links">
+          <strong>Direct category views:</strong>
+          <ul>
+            <li><a href="./?cat=News">News</a></li>
+            <li><a href="./?cat=Weather">Weather</a></li>
+            <li><a href="./?cat=Video">Video</a></li>
+            <li><a href="./?cat=Audio">Audio</a></li>
+            <li><a href="./?cat=Education">Education</a></li>
+            <li><a href="./?cat=Food">Food</a></li>
+            <li><a href="./?cat=Sport">Sport</a></li>
+            <li><a href="./?cat=UK+Nations">UK Nations</a></li>
+            <li><a href="./?cat=Children">Children</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
